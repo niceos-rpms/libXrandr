@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://www.x.org"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "HPND-sell-variant"
+          }
+        }
+      ],
+      "name": "libXrandr",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "libXrandr"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.5.4-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "e66bc2e5cd3052df8c2ff520aa8669897cb43f713a2f56803352b1386ced5f37"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "71770c6c30803c6e9a0a57490237d5db85a0fb3018771340644d7b10995f018b"
+        }
+      ],
+      "purl": "pkg:rpm/libXrandr@1.5.4-1",
+      "type": "library",
+      "version": "1.5.4-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1ad5b065375f4a85915aa60611cc6407c060492a214d7f9daf214be752c3b4d3"
+        }
+      ],
+      "name": "libXrandr-1.5.4.tar.xz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://xorg.freedesktop.org/archive/individual/lib/libXrandr-1.5.4.tar.xz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "libXrandr-1.5.4.tar.xz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://www.x.org"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "HPND-sell-variant"
+          }
+        }
+      ],
+      "name": "libXrandr",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "libXrandr"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.5.4-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "e66bc2e5cd3052df8c2ff520aa8669897cb43f713a2f56803352b1386ced5f37"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "71770c6c30803c6e9a0a57490237d5db85a0fb3018771340644d7b10995f018b"
+        }
+      ],
+      "purl": "pkg:rpm/libXrandr@1.5.4-1",
+      "type": "library",
+      "version": "1.5.4-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

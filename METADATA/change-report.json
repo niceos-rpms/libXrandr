@@ -1,0 +1,63 @@
+{
+  "actions": [],
+  "diff": {
+    "package": "libXrandr",
+    "package_fields": {
+      "epoch": {
+        "changed": false,
+        "new": null,
+        "old": null
+      },
+      "evr": {
+        "changed": false,
+        "new": "1.5.4-1",
+        "old": "1.5.4-1"
+      },
+      "name": {
+        "changed": false,
+        "new": "libXrandr",
+        "old": "libXrandr"
+      },
+      "release": {
+        "changed": false,
+        "new": "1",
+        "old": "1"
+      },
+      "version": {
+        "changed": false,
+        "new": "1.5.4",
+        "old": "1.5.4"
+      }
+    },
+    "sources": {
+      "added": [],
+      "changed_same_name": [],
+      "kind_or_index_changed": [],
+      "new_total": 1,
+      "old_total": 1,
+      "removed": [],
+      "unchanged": [
+        "libXrandr-1.5.4.tar.xz"
+      ]
+    },
+    "spec": {
+      "changed_vs_dst": false,
+      "changed_vs_lock": false,
+      "dst_sha256": "e66bc2e5cd3052df8c2ff520aa8669897cb43f713a2f56803352b1386ced5f37",
+      "exists_in_core": true,
+      "new_sha256": "e66bc2e5cd3052df8c2ff520aa8669897cb43f713a2f56803352b1386ced5f37",
+      "old_lock_sha256": "e66bc2e5cd3052df8c2ff520aa8669897cb43f713a2f56803352b1386ced5f37"
+    },
+    "spec_file": "libXrandr.spec",
+    "status": "existing"
+  },
+  "dry_run": false,
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "mode": "update",
+  "package": "libXrandr",
+  "run_id": "20260427T175349Z"
+}

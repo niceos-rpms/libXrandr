@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "libXrandr-1.5.4.tar.xz",
+      "gost12": "80eda1f6016e73a8ee4802c10131071f6bef26a08c79dda1f7ff911641b83210",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "libXrandr-1.5.4.tar.xz",
+      "remote_url": "https://xorg.freedesktop.org/archive/individual/lib/libXrandr-1.5.4.tar.xz",
+      "sha256": "1ad5b065375f4a85915aa60611cc6407c060492a214d7f9daf214be752c3b4d3",
+      "size": 282928,
+      "token": "https://xorg.freedesktop.org/archive/individual/lib/libXrandr-1.5.4.tar.xz",
+      "wanted": "libXrandr-1.5.4.tar.xz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "libXrandr",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "1.5.4-1",
+    "name": "libXrandr",
+    "release": "1",
+    "version": "1.5.4"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "libXrandr.spec",
+    "gost12": "555f308ed69b9dd8382884ef28e4f4e2a566f8e4cc4d4278af6be0e365e52fa0",
+    "preprocessed_sha256": "06d9a3bb61950a7d5f83a93f9236b7df1edceb4dcc49858ed52b90634413658d",
+    "sha256": "e66bc2e5cd3052df8c2ff520aa8669897cb43f713a2f56803352b1386ced5f37"
+  }
+}

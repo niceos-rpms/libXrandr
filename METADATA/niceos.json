@@ -1,0 +1,108 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:libxrandr:libxrandr:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "autoconf",
+      "automake",
+      "libtool",
+      "make",
+      "pkgconfig(randrproto) >= 1.5.0",
+      "pkgconfig(x11) >= 1.6.0",
+      "pkgconfig(xext)",
+      "pkgconfig(xrender)",
+      "xorg-x11-proto-devel",
+      "xorg-x11-util-macros"
+    ],
+    "Requires": [
+      "libX11 >= 1.6.0",
+      "libXrandr = 1.5.4-1"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/libXrandr@1.5.4-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "71770c6c30803c6e9a0a57490237d5db85a0fb3018771340644d7b10995f018b",
+  "metadata_format": 2,
+  "package_dir": "libXrandr",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/libXrandr.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "libXrandr-1.5.4.tar.xz",
+        "gost12": "80eda1f6016e73a8ee4802c10131071f6bef26a08c79dda1f7ff911641b83210",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "libXrandr-1.5.4.tar.xz",
+        "remote_url": "https://xorg.freedesktop.org/archive/individual/lib/libXrandr-1.5.4.tar.xz",
+        "sha256": "1ad5b065375f4a85915aa60611cc6407c060492a214d7f9daf214be752c3b4d3",
+        "size": 282928,
+        "token": "https://xorg.freedesktop.org/archive/individual/lib/libXrandr-1.5.4.tar.xz",
+        "wanted": "libXrandr-1.5.4.tar.xz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "1.5.4-1",
+    "gost12": "555f308ed69b9dd8382884ef28e4f4e2a566f8e4cc4d4278af6be0e365e52fa0",
+    "license": "HPND-sell-variant",
+    "name_tag": "libXrandr",
+    "preprocessed_sha256": "06d9a3bb61950a7d5f83a93f9236b7df1edceb4dcc49858ed52b90634413658d",
+    "release": "1",
+    "sha256": "e66bc2e5cd3052df8c2ff520aa8669897cb43f713a2f56803352b1386ced5f37",
+    "summary": "Library for managing screen and display settings",
+    "url": "http://www.x.org",
+    "version": "1.5.4"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "www.x.org",
+      "xorg.freedesktop.org"
+    ]
+  }
+}
